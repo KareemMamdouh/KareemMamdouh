@@ -1,6 +1,6 @@
 <h2>Hey there! I'm Kareem Mamdouh. <img width="20" src="./Hi.gif" /></h2>
 
-<p>I'm a senior Front-end web developer with 4 years of experience developing and delivering high-quality React applications for
+<p>I'm a senior Front-end web developer with 7 years of experience developing and delivering high-quality React applications for
 different market sectors, very interested in exploring, learning and applying every new technology​</p>
 <h3 align="center">My Skills</h3>
 <p align="center">
